@@ -1,0 +1,1 @@
+Licenca de uso academico.
